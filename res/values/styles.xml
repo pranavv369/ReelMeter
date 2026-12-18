@@ -1,0 +1,5 @@
+<resources><string name="description">Estimates Reels viewed using Instagram screen structure and scroll events. Shows a tiny counter. Only daily totals and settings are saved on this phone.</string>
+<style name="App" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:colorAccent">#B5FF73</item>
+<item name="android:windowBackground">#101015</item><item name="android:statusBarColor">#101015</item><item name="android:navigationBarColor">#101015</item>
+</style></resources>

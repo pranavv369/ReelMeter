@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' version '8.6.1' }
+android {
+    namespace 'in.reelmeter'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'in.reelmeter'
+        minSdk 29
+        targetSdk 34
+        versionCode 17
+        versionName '8.6 Auto'
+    }
+}
+
+android.sourceSets.main {
+    manifest.srcFile 'AndroidManifest.xml'
+    java.setSrcDirs(['.'])
+    java.include '*.java'
+    res.setSrcDirs(['res'])
+}
